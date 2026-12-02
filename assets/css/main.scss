@@ -5,6 +5,26 @@ search: false
 
 @charset "utf-8";
 
+/* Code block palette (One Dark-ish) -- must come before the theme imports */
+$monospace: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+$base00: #282c34; // background
+$base01: #2f343f;
+$base02: #3e4451;
+$base03: #5c6370;
+$base04: #7f848e; // comments
+$base05: #abb2bf; // default text
+$base06: #c8ccd4;
+$base07: #e6e6e6;
+$base08: #e06c75; // variables (%values)
+$base09: #d19a66; // numbers
+$base0a: #e5c07b; // types
+$base0b: #98c379; // strings
+$base0c: #56b6c2; // builtins / punctuation-ish
+$base0d: #61afef; // functions (@symbols)
+$base0e: #c678dd; // keywords / ops
+$base0f: #be5046;
+$code-background-color: #f3f4f6;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -25,3 +45,26 @@ search: false
 .pub__bib summary::-webkit-details-marker { display: none; }
 .pub__bib[open] summary { background: mix(#fff, $link-color, 85%); }
 .pub__bib pre { margin: 0.6em 0 0; font-size: 1em; white-space: pre; overflow-x: auto; }
+
+/* Code block polish */
+div.highlighter-rouge,
+figure.highlight {
+  font-size: 0.8em;
+  line-height: 1.6;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  margin-bottom: 1.5em;
+
+  > pre,
+  pre.highlight {
+    padding: 1.1em 1.3em;
+  }
+}
+.highlight .nl { color: $base0c; }           // ^bb0 block labels
+.highlight .na { color: $base0c; }           // #dialect.attr
+.page__content :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+}
+code, pre { font-variant-ligatures: none; }
