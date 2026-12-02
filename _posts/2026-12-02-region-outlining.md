@@ -527,8 +527,8 @@ for every remaining mutable captured value v:
 
 [^outline-bug]: https://github.com/EnzymeAD/Enzyme-JAX/issues/3204    
 
-[^while-loop-semantics]: JAX documentation of `jax.lax.while_loop`
-    https://docs.jax.dev/en/latest/_autosummary/jax.lax.while_loop.html   
+[^while-loop-semantics]: JAX documentation of
+    [`jax.lax.while_loop`](https://docs.jax.dev/en/latest/_autosummary/jax.lax.while_loop.html)
 
 [^side-effect-interfaces]: `MemoryEffectsOpInterface` and other side-effect
     interfaces are defined in upstream LLVM using TableGen at
